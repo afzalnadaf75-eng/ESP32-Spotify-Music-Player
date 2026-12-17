@@ -6,9 +6,13 @@ The project aims to bring a visual music-playing experience to a compact embedde
 
 ## 📸 Project Gallery
 
-\<p align="center">   \<img src="images/project-main.webp" width="500"> \</p>
+<img width="1280" height="960" alt="image 1" src="https://github.com/user-attachments/assets/3cf6c1ae-06c7-4a0c-a680-6180c14e80c1" />
 
-\<p align="center">   \<img src="images/project-setup.webp" width="400">   \<img src="images/project-closeup.webp" width="400"> \</p>
+
+<img width="960" height="1280" alt="image 2" src="https://github.com/user-attachments/assets/6d172e73-98cb-416e-9c72-b65cecc2993b" />
+
+<img width="960" height="1280" alt="image 3" src="https://github.com/user-attachments/assets/6599d761-4090-4c52-988b-823a90e97b4b" />
+
 
 ## ✨ Features
 
